@@ -1,0 +1,126 @@
+[
+  {
+    "provincialRegistry": {
+
+        "province": {
+           "name": "Quebec"
+        },
+        "vehicles": [
+			{
+				"VIN": "2T3P1RFV3NC200007",
+				"make": "Toyota",
+				"model": "RAV4",
+				"year": 2022,
+				"colour": "Grey",
+				"status": "Stolen",
+				"registrationDate": "2022-03-18",
+				"owner": {
+				   "fullName": "Julien Tremblay",
+				   "address": "1450 Rue Sherbrooke O, Montréal, QC H3G 1K4",
+				   "phoneNumber": "514-555-0106",
+				   "driversLicence": "T6510-150389-02"
+				},
+				"theftReport": {
+				   "dateReported": "2026-08-19",
+				   "reportingAgency": "Service de police de la Ville de Montréal",
+				   "status": "Open",
+				   "recoveryDate": null
+				}
+			},
+			{
+				"VIN": "5TDGZRBH4LS200010",
+				"make": "Toyota",
+				"model": "Highlander",
+				"year": 2020,
+				"colour": "Black",
+				"status": "Stolen",
+				"registrationDate": "2020-11-05",
+				"owner": {
+				   "fullName": "Julien Tremblay",
+				   "address": "1450 Rue Sherbrooke O, Montréal, QC H3G 1K4",
+				   "phoneNumber": "514-555-0106",
+				   "driversLicence": "T6510-150389-02"
+				},
+				"coOwner": {
+				   "fullName": "Marie Tremblay",
+				   "address": "1450 Rue Sherbrooke O, Montréal, QC H3G 1K4",
+				   "phoneNumber": "514-555-0114",
+				   "driversLicence": "T6510-220791-03"
+				},
+				"theftReport": {
+				   "dateReported": "2026-10-30",
+				   "reportingAgency": "Service de police de la Ville de Montréal",
+				   "status": "Open",
+				   "recoveryDate": null
+				}
+			},
+			{
+				"VIN": "1C4HJXEG7MW200008",
+				"make": "Jeep",
+				"model": "Wrangler",
+				"year": 2021,
+				"colour": "Green",
+				"status": "Active",
+				"registrationDate": "2021-07-02",
+				"owner": {
+				   "fullName": "Camille Gagnon",
+				   "address": "33 Rue Saint-Jean, Québec, QC G1R 1N7",
+				   "phoneNumber": "418-555-0107",
+				   "driversLicence": "G2550-240792-05"
+				}
+			},
+			{
+				"VIN": "5XYP3DHC8NG200009",
+				"make": "Kia",
+				"model": "Telluride",
+				"year": 2022,
+				"colour": "White",
+				"status": "Active",
+				"registrationDate": "2022-06-10",
+				"owner": {
+				   "fullName": "Antoine Roy",
+				   "address": "210 Boul. Saint-Martin O, Laval, QC H7M 1Y8",
+				   "phoneNumber": "450-555-0108",
+				   "driversLicence": "R6000-091185-08"
+				}
+			},
+			{
+				"VIN": "2HKRW2H85LH200011",
+				"make": "Honda",
+				"model": "CR-V",
+				"year": 2020,
+				"colour": "Blue",
+				"status": "Active",
+				"registrationDate": "2020-05-22",
+				"owner": {
+				   "fullName": "Isabelle Côté",
+				   "address": "87 Rue King O, Sherbrooke, QC J1H 1P1",
+				   "phoneNumber": "819-555-0109",
+				   "driversLicence": "C3000-270594-11"
+				}
+			},
+			{
+				"VIN": "1C6SRFFT6NN200012",
+				"make": "Ram",
+				"model": "1500",
+				"year": 2022,
+				"colour": "Red",
+				"status": "Stolen",
+				"registrationDate": "2022-01-14",
+				"owner": {
+				   "fullName": "Camille Gagnon",
+				   "address": "33 Rue Saint-Jean, Québec, QC G1R 1N7",
+				   "phoneNumber": "418-555-0107",
+				   "driversLicence": "G2550-240792-05"
+				},
+				"theftReport": {
+				   "dateReported": "2026-07-11",
+				   "reportingAgency": "Service de police de la Ville de Québec",
+				   "status": "Open",
+				   "recoveryDate": null
+				}
+			}
+        ]
+    }
+  }
+]

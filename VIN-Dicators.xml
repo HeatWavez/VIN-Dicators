@@ -1,0 +1,152 @@
+<ProvincialRegistry province="Ontario">
+ 
+    <Vehicle>
+        <VIN>2T3W1RFV8MW100001</VIN>
+        <Make>Toyota</Make>
+        <Model>RAV4</Model>
+        <Year>2021</Year>
+        <Colour>Silver</Colour>
+        <Status>Stolen</Status>
+        <RegistrationDate>2021-05-12</RegistrationDate>
+ 
+        <Owner>
+            <Name>Priya Sharma</Name>
+            <Address>42 Maple Ave, Toronto, ON M4E 1A1</Address>
+            <Phone>416-555-0101</Phone>
+            <DriversLicence>S4721-30589-85612</DriversLicence>
+        </Owner>
+ 
+        <TheftReport>
+            <ReportedDate>2026-10-14</ReportedDate>
+            <Agency>Toronto Police Service</Agency>
+            <ReportStatus>Open</ReportStatus>
+            <RecoveryDate/>
+        </TheftReport>
+    </Vehicle>
+ 
+ 
+    <Vehicle>
+        <VIN>1FTFW1E58NF100004</VIN>
+        <Make>Ford</Make>
+        <Model>F-150</Model>
+        <Year>2022</Year>
+        <Colour>Blue</Colour>
+        <Status>Active</Status>
+        <RegistrationDate>2022-04-09</RegistrationDate>
+ 
+        <Owner>
+            <Name>Priya Sharma</Name>
+            <Address>42 Maple Ave, Toronto, ON M4E 1A1</Address>
+            <Phone>416-555-0101</Phone>
+            <DriversLicence>S4721-30589-85612</DriversLicence>
+        </Owner>
+ 
+        <CoOwner>
+            <Name>Arjun Sharma</Name>
+            <Address>42 Maple Ave, Toronto, ON M4E 1A1</Address>
+            <Phone>416-555-0113</Phone>
+            <DriversLicence>S4721-10467-90822</DriversLicence>
+        </CoOwner>
+    </Vehicle>
+ 
+ 
+    <Vehicle>
+        <VIN>5J6RW2H59ML100002</VIN>
+        <Make>Honda</Make>
+        <Model>CR-V</Model>
+        <Year>2021</Year>
+        <Colour>Black</Colour>
+        <Status>Stolen</Status>
+        <RegistrationDate>2021-08-03</RegistrationDate>
+ 
+        <Owner>
+            <Name>Daniel Okafor</Name>
+            <Address>3020 New St, Burlington, ON L7N 1M5</Address>
+            <Phone>905-555-0199</Phone>
+            <DriversLicence>O1834-27610-90215</DriversLicence>
+        </Owner>
+ 
+        <TheftReport>
+            <ReportedDate>2026-12-01</ReportedDate>
+            <Agency>Halton Regional Police Service</Agency>
+            <ReportStatus>Open</ReportStatus>
+            <RecoveryDate/>
+        </TheftReport>
+    </Vehicle>
+ 
+ 
+    <Vehicle>
+        <VIN>2T2BZMCA5KC100003</VIN>
+        <Make>Lexus</Make>
+        <Model>RX 350</Model>
+        <Year>2019</Year>
+        <Colour>White</Colour>
+        <Status>Stolen</Status>
+        <RegistrationDate>2019-06-21</RegistrationDate>
+ 
+        <Owner>
+            <Name>Emily Chen</Name>
+            <Address>7 Riverside Dr, Ottawa, ON K1S 3M4</Address>
+            <Phone>613-555-0103</Phone>
+            <DriversLicence>C3602-71458-95308</DriversLicence>
+        </Owner>
+ 
+        <TheftReport>
+            <ReportedDate>2026-09-02</ReportedDate>
+            <Agency>Ottawa Police Service</Agency>
+            <ReportStatus>Open</ReportStatus>
+            <RecoveryDate/>
+        </TheftReport>
+    </Vehicle>
+ 
+ 
+    <Vehicle>
+        <VIN>2HGFC2F69LH100005</VIN>
+        <Make>Honda</Make>
+        <Model>Civic</Model>
+        <Year>2020</Year>
+        <Colour>Red</Colour>
+        <Status>Active</Status>
+        <RegistrationDate>2020-09-15</RegistrationDate>
+ 
+        <Owner>
+            <Name>Marcus Thompson</Name>
+            <Address>255 Dundas St, London, ON N6A 1H3</Address>
+            <Phone>519-555-0104</Phone>
+            <DriversLicence>T5193-82047-00117</DriversLicence>
+        </Owner>
+ 
+        <TheftReport>
+            <ReportedDate>2025-11-20</ReportedDate>
+            <Agency>London Police Service</Agency>
+            <ReportStatus>Recovered</ReportStatus>
+            <RecoveryDate>2025-12-05</RecoveryDate>
+        </TheftReport>
+    </Vehicle>
+ 
+ 
+    <Vehicle>
+        <VIN>SALGS2SE4MA100006</VIN>
+        <Make>Land Rover</Make>
+        <Model>Range Rover</Model>
+        <Year>2021</Year>
+        <Colour>Black</Colour>
+        <Status>Exported</Status>
+        <RegistrationDate>2021-02-27</RegistrationDate>
+ 
+        <Owner>
+            <Name>Sofia Rossi</Name>
+            <Address>90 Lakeshore Rd, Mississauga, ON L5H 1G6</Address>
+            <Phone>905-555-0105</Phone>
+            <DriversLicence>R3240-55871-96421</DriversLicence>
+        </Owner>
+ 
+        <TheftReport>
+            <ReportedDate>2026-03-15</ReportedDate>
+            <Agency>Peel Regional Police</Agency>
+            <ReportStatus>Closed</ReportStatus>
+            <RecoveryDate/>
+        </TheftReport>
+    </Vehicle>
+ 
+</ProvincialRegistry>
